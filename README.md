@@ -18,7 +18,29 @@ El diseño se basa en una arquitectura de clases diseñada para maximizar la reu
 ## 📊 Diseño y Modelado
 Antes de la codificación, se realizó un modelado completo utilizando **UML**, definiendo la visibilidad de atributos, métodos y las relaciones de herencia entre las entidades.
 
+![Diagrama de clases UML](src/ImagenUML/PrograII_Parcial1_DeLeonFernando.png)
+
 ## 💻 Tecnologías Utilizadas
 * **Lenguaje:** Java SE.
 * **Modelado:** UML (Umletino).
 * **Conceptos clave:** Herencia, Encapsulamiento, Polimorfismo, Excepciones Personalizadas.
+
+## ▶️ Cómo ejecutarlo
+
+Requisitos: JDK 24 (la versión con la que se compiló el proyecto).
+
+Abrí el proyecto en **NetBeans** y ejecutá la clase `Main`, o desde la terminal, en la carpeta del proyecto:
+
+```bash
+javac -d out src/sistemagestionexpedicionesespaciales/*.java
+java -cp out sistemagestionexpedicionesespaciales.Main
+```
+
+El programa funciona por consola, con un menú de opciones.
+
+---
+
+## Autor
+
+**Fernando De León** — Técnico Universitario en Programación (UTN, Facultad Regional Avellaneda)
+[LinkedIn](https://www.linkedin.com/in/fernando-nicolas-de-leon) · [GitHub](https://github.com/Fer-DeLeon)
